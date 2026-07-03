@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube OS — personal Shorts production pipeline</title>
+<style>
+  body{max-width:760px;margin:40px auto;padding:0 20px;font-family:Georgia,serif;line-height:1.6;color:#1a1a2e}
+  h1,h2{font-family:Helvetica,Arial,sans-serif;color:#0f3460}
+  h1{border-bottom:3px solid #0f3460;padding-bottom:8px}
+  code{background:#f0f0f5;padding:1px 5px;border-radius:4px}
+  a{color:#16537e}
+</style>
+</head>
+<body>
+<h1>YouTube OS — personal Shorts production pipeline</h1>
+<p>YouTube OS is a <strong>single-user, personal automation tool</strong> built and operated by one
+individual creator. It produces original short-form videos (scripts, narration, and editing are all
+created by the operator's own tooling) and uploads them to the operator's <strong>own YouTube
+channels</strong> using the YouTube Data API. It also reads comments on those same channels to help
+the operator draft replies, and reads the operator's own channel analytics to inform future content.</p>
+<ul>
+<li><strong>Users:</strong> exactly one — the channel owner. No sign-up, no third-party access, no hosted service.</li>
+<li><strong>Channels served:</strong> only channels owned by the operator's own Google accounts, authorized via OAuth.</li>
+<li><strong>What it never does:</strong> no scraping of other creators' data, no bulk data harvesting,
+no competitive analytics, no resale or sharing of any YouTube data.</li>
+</ul>
+
+<h2 id="privacy-policy">Privacy Policy</h2>
+<p><em>Effective date: July 2, 2026</em></p>
+<p>YouTube OS uses YouTube API Services. By using the tool, the single operator agrees to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+<a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+<ol>
+<li><strong>What data is accessed.</strong> Via the YouTube Data API and YouTube Analytics API, the
+tool accesses only the operator's own channel data: video metadata it uploads, comments left on the
+operator's own videos, and aggregate analytics for the operator's own channels.</li>
+<li><strong>What is stored.</strong> Video metadata, comment text, and analytics snapshots for the
+operator's own channels are cached in local files on the operator's personal computer, solely to run
+the pipeline (e.g., avoiding duplicate replies, tracking performance). Nothing is stored in the
+cloud and nothing is shared with any third party.</li>
+<li><strong>No third-party users.</strong> The tool has a single user (the operator), so it collects
+no personal information from anyone else. Commenters' public display names and comment text are
+processed only to draft replies on the operator's own videos and are retained no longer than 30 days.</li>
+<li><strong>Data deletion.</strong> All stored API data can be deleted at any time by deleting the
+tool's local state files. To revoke the tool's access entirely, visit
+<a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</li>
+<li><strong>Cookies / tracking.</strong> This site and the tool use no cookies and no tracking.</li>
+<li><strong>Contact.</strong> Questions about this policy: <code>adriancisnerosspeed@gmail.com</code>.</li>
+</ol>
+
+<h2 id="terms-of-service">Terms of Service</h2>
+<p>YouTube OS is personal software operated by its owner for their own channels. It is not offered
+as a service to others. Its use of YouTube API Services is governed by the
+<a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API
+Services Terms of Service</a>.</p>
+</body>
+</html>
